@@ -1,0 +1,41 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "replay.replay",
+	"name": "REPLAY",
+	"developer": "REPLAY",
+	"description": "Automatically records attempts that reach a chosen percent, then lets you watch them back with a click overlay.",
+	"settings": {
+		"min-percent": {
+			"type": "float",
+			"name": "Record From Percent",
+			"description": "An attempt is saved as a replay clip if you reach at least this percent of the level.",
+			"default": 25.0,
+			"min": 0.0,
+			"max": 100.0
+		},
+		"max-clips": {
+			"type": "int",
+			"name": "Clips Per Level",
+			"description": "How many clips to keep per level. The oldest ones are deleted first.",
+			"default": 10,
+			"min": 1,
+			"max": 100
+		},
+		"overlay-live": {
+			"type": "bool",
+			"name": "Click Overlay While Playing",
+			"description": "Show the click overlay during your normal attempts too (it is always shown while watching a replay).",
+			"default": true
+		},
+		"show-hud": {
+			"type": "bool",
+			"name": "Show Status Label",
+			"description": "Show a small label with the REC / WATCHING status and current percent.",
+			"default": true
+		}
+	}
+}
